@@ -7,12 +7,12 @@ Explore the full project at [nanomq.io](https://nanomq.io/).
 ## Core Project
 
 - **[NanoMQ](https://github.com/nanomq/nanomq)**  
-  Ultra-lightweight MQTT 5.0/3.1.1 broker with built-in actor model for edge scenarios — perfect for mission-critical IoT and automotive applications.
+  Ultra-lightweight MQTT 5.0/3.1.1 broker with built-in actor model for edge scenarios and automotive applications.
 
 ## Enterprise Edition
 
 - **[EMQX Edge](https://www.emqx.com/en/products/emqx-edge)**  
-  The enterprise-grade edition of NanoMQ, enhanced with advanced features like seamless edge-to-cloud bridging, rule engine, dashboard, REST API management, high-availability clustering, and robust security — ideal for production-grade industrial IoT deployments.
+  The enterprise-grade edition of NanoMQ, enhanced with advanced features like seamless edge-to-cloud bridging, rule engine, dashboard, REST API management, high-availability clustering, and robust security IoT deployments.
 
 ## Client SDKs
 
